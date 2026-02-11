@@ -31,7 +31,7 @@ Passionate about building scalable web applications & clean UI experiences.
 ## 💼 Available For Freelance Work
 I can help with:
 
-- Custom Shopify Store Development
+- Custom Shopify & Medusa Store Development
 - React Frontend Development
 - REST API Development
 - Authentication & Middleware Setup
