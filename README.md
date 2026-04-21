@@ -1,15 +1,19 @@
 # Hey 👋 I'm Ayush Dobariya
 
-### 🚀 Frontend Developer at Tameta Tech
-Passionate about building scalable web applications & clean UI experiences.
+## 👨‍💻 About Me
+
+Frontend Developer | A minimalist with a keen eye for perfection, dedicated to optimizing every aspect of my work. I focus on delivering exceptional user experiences with clean, efficient, and scalable solutions.
+
+Experienced in **React.js** and **Next.js**, and constantly exploring new technologies to grow and improve. 🌟🚀
 
 ---
 
-## 💼 About Me
-- 💻 Frontend Developer (React, JavaScript, HTML, CSS)
-- 🔥 Learning Backend (Node.js, Express, MongoDB)
-- 🛒 Shopify & Medusa Developer
-- 🎯 Goal: Building Service-Based Freelance Agency and SaaS Product
+## 💼 What I Do
+
+- 💻 Build modern web apps using React & Next.js  
+- 🛒 Develop Shopify & Medusa-based eCommerce solutions  
+- 🔥 Currently expanding into Backend (Node.js, Express, MongoDB)  
+- 🎯 Working towards building a Freelance Agency & SaaS products  
 
 ---
 
